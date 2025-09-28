@@ -1,0 +1,13 @@
+# Appium Python client
+Appium-Python-Client==3.2.1
+
+# Selenium WebDriver (dependency for Appium)
+selenium==4.15.2
+
+# Additional useful libraries
+pytest==7.4.3
+pytest-html==4.1.1
+allure-pytest==2.13.2
+
+# For better logging and configuration
+python-dotenv==1.0.0
